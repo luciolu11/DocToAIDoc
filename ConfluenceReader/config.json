@@ -1,0 +1,24 @@
+{
+  "confluence": {
+    "url": "https://your-domain.atlassian.net/wiki",
+    "username": "your-email@example.com",
+    "api_token": "your-api-token"
+  },
+  "download": {
+    "path": "./confluence_data",
+    "max_workers": 5,
+    "rate_limit_delay": 0.5,
+    "incremental": true
+  },
+  "output": {
+    "save_json": true,
+    "save_markdown": true,
+    "save_html": false,
+    "include_attachments": true
+  },
+  "filter": {
+    "exclude_spaces": [],
+    "include_spaces": [],
+    "max_depth": 10
+  }
+}

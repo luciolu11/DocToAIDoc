@@ -1,0 +1,9 @@
+url,pdf,md,status,error
+https://example.com,,,load_failed,"Page.goto: net::ERR_CONNECTION_CLOSED at https://example.com/
+Call log:
+  - navigating to ""https://example.com/"", waiting until ""networkidle""
+"
+https://www.wikipedia.org,,,load_failed,"Page.goto: Navigation to ""https://www.wikipedia.org/"" is interrupted by another navigation to ""chrome-error://chromewebdata/""
+Call log:
+  - navigating to ""https://www.wikipedia.org/"", waiting until ""networkidle""
+"
